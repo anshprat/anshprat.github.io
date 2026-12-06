@@ -1,4 +1,5 @@
 ---
+date: 2015-05-19 17:08:12 +0530
 layout: post
 title: Easy git rebase using reset
 ---
