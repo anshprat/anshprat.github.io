@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Fedora EC2 HVM AMI
-date: 2014-08-03 06:01:07.000000000 +02:00
+date: 2014-08-03 11:31:07 +0530
 categories:
 - aws
 - cloud
@@ -22,7 +22,7 @@ meta:
 author: 
 ---
 <p>In this blog post, I am going to tell you how to setup a Fedora HVM Image from the official Fedora PV Image on Amazon EC2. In general, this basically covers how to convert a PV image into a HVM image for AWS EC2. This works for fedora, but might not work for other OSes.</p>
-<p>I assume you know about <a href="http://aws.amazon.com/" target="_blank">AWS</a>, <a href="http://aws.amazon.com/ec2/" title="EC2" target="_blank">EC2</a>, <a href="http://aws.amazon.com/amazon-linux-ami/" title="AMI" target="_blank">AMI</a>, <a href="http://palakonda.org/2012/10/30/aws-virtualization-hvm-vs-paravirtualization/" target="_blank">HVM and PV</a>. Amazon has been steadily pushing towards using HVM. With the latest round of launches on <a href="http://aws.amazon.com/about-aws/whats-new/2014/07/01/introducing-t2-the-new-low-cost-general-purpose-instance-type-for-amazon-ec2/" target="_blank">July 1, 2014</a>, Amazon now shows only HVM Images by default when you go to launch an instance. You now have to search for PV images. One benefit of using HVM images is better access to underlying hardware resources which gives benefits such as <a href="docs.aws.amazon.com/AWSEC2/latest/UserGuide/enhanced-networking.html" target="_blank">enhanced networking</a>.</p>
+<p>I assume you know about <a href="http://aws.amazon.com/" target="_blank">AWS</a>, <a href="http://aws.amazon.com/ec2/" title="EC2" target="_blank">EC2</a>, <a href="http://aws.amazon.com/amazon-linux-ami/" title="AMI" target="_blank">AMI</a>, <a href="http://palakonda.org/2012/10/30/aws-virtualization-hvm-vs-paravirtualization/" target="_blank">HVM and PV</a>. Amazon has been steadily pushing towards using HVM. With the latest round of launches on <a href="http://aws.amazon.com/about-aws/whats-new/2014/07/01/introducing-t2-the-new-low-cost-general-purpose-instance-type-for-amazon-ec2/" target="_blank">July 1, 2014</a>, Amazon now shows only HVM Images by default when you go to launch an instance. You now have to search for PV images. One benefit of using HVM images is better access to underlying hardware resources which gives benefits such as <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/enhanced-networking.html" target="_blank">enhanced networking</a>.</p>
 <p>Fedora has official Amazon AWS EC2 AMIs available at <a href="http://cloud.fedoraproject.org/" title="http://cloud.fedoraproject.org/" target="_blank">http://cloud.fedoraproject.org/</a>. However presently it only has para-virtualized (PV) Images. </p>
 <p>I have been working extensively on AWS EC2 for the last few weeks and have realized that for best performance, we should be using HVM images.</p>
 <p>For this particular project, I was interested in <a href="https://lwn.net/Articles/552904/" title="The multiqueue block layer" target="_blank">the multiqueue block layer</a>, which was introduced in<a href="http://kernelnewbies.org/Linux_3.13#head-3e5f0c2bcebc98efd197e3036dd814eadd62839c" title="Kernel 3.13" target="_blank"> kernel 3.13</a>.</p>

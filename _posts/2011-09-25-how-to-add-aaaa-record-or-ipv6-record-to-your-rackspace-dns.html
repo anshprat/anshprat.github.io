@@ -1,7 +1,7 @@
 ---
 layout: post
 title: how to add AAAA record (or ipv6 record) to your rackspace dns
-date: 2011-09-25 05:28:55.000000000 +02:00
+date: 2011-09-25 10:58:55 +0530
 categories:
 - ipv6
 - linux
@@ -23,7 +23,7 @@ meta:
 author: 
 ---
 <p>UPDATE: Don't bother setting it up if you are only using the rackspace cloud server. Their DNS doesn't support ipv6 yet and apparently won't propagate the AAAA records yet :! Thats kinda funny since they do have load balancer services on ipv6 now. Waiting on some response/confirmation from Waz mentioned in the post. I ve moved my DNS back to my domain registrator, GoDaddy.</p>
-<p>I was earlier hosting with slicehost and <a href="http://hackalyst.info/2010/02/24/how-to-add-subdomain-in-slicehost-dns/" target="_blank">their dns</a> was a smooth drive when it came to adding any DNS entries.</p>
+<p>I was earlier hosting with slicehost and <a href="/how-to-add-subdomain-in-slicehost-dns/" target="_blank">their dns</a> was a smooth drive when it came to adding any DNS entries.</p>
 <p>I then moved to their parent company rackspace as they had cheaper plans. Slicehost was slated to move to same plans but some time down the year.</p>
 <p>Anyways, after I moved to rackspace, I decided to add the IPv6 domain back to my server. In slicehost it was pretty simple, but in rackspace, oh no!</p>
 <p>The rackspace DNS is still in primitive era. Recently they have announced overhaul of their entire DNS but its yet stuck in the last mile deliverable, i.e, a working GUI.</p>

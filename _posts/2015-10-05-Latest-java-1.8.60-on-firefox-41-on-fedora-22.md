@@ -1,4 +1,5 @@
 ---
+date: 2015-10-05 14:04:31 +0530
 layout: post
 title: Latest java 1.8.60 on firefox 41 on fedora 22 
 ---

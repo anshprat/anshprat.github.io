@@ -1,4 +1,5 @@
 ---
+date: 2016-06-16 08:09:17 +0530
 layout: post
 title: How to manage conflict during git rebase?
 ---
