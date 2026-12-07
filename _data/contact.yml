@@ -1,0 +1,19 @@
+# The contact icons in the sidebar.
+
+- type: github
+  icon: "fab fa-github"
+
+- type: twitter
+  icon: "fa-brands fa-x-twitter"
+
+- type: linkedin
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/anshuprateek"
+
+- type: stack-overflow
+  icon: "fab fa-stack-overflow"
+  url: "https://stackoverflow.com/users/1675384/anshu-prateek"
+
+- type: rss
+  icon: "fas fa-rss"
+  noblank: true
