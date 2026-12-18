@@ -4,11 +4,11 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-I'm Anshu Prateek, an engineering leader based in Bangalore. I have worked in software since 2009.
+I'm Anshu Prateek, VP Engineering at [Noon](https://noon.design), where we build AI design software. I lead the platform team from Bangalore: engineering delivery, infrastructure, security, and our cloud and AI spend.
 
-Today I'm VP Engineering at [Noon](https://noon.design), where we build AI design software. I lead the platform team: delivery, release quality, infrastructure and cloud cost, security, and hiring.
+Most of my career has been building infrastructure and financial systems at scale. Before Noon, I led engineering for PhonePe's lending business. Before that, I spent seven years at Grab Financial Group. I joined as one of its first engineers in Bangalore, helped grow engineering to 200, and set up infrastructure in Malaysia, Indonesia and Vietnam.
 
-I started in operations and DevOps, and most of the older posts here come from that time. Later I moved into SRE and then engineering leadership. I care about small teams that ship on predictable dates without breaking production.
+I started in 2009 in operations and DevOps, at Yahoo, Aerospike and Jio. Most of the older posts here come from that time.
 
 ### Where I've worked
 
@@ -37,6 +37,6 @@ I build small tools that I need myself: Chrome extensions, iOS apps, and tooling
 - [LinkedIn](https://www.linkedin.com/in/anshuprateek)
 - [GitHub](https://github.com/anshprat)
 
-### Contact me
+### Get in touch
 
-anshuprateek@g.m.a.i.l.c.o.m
+If you work on platform engineering, AI cost or scaling engineering teams, I'm happy to compare notes. Reach me on [LinkedIn](https://www.linkedin.com/in/anshuprateek), or by email at anshuprateek@g.m.a.i.l.c.o.m
