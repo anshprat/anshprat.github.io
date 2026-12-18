@@ -6,13 +6,13 @@ order: 4
 
 I'm Anshu Prateek, an engineering leader based in Bangalore. I have worked in software since 2009.
 
-Today I'm a Member of Technical Staff at [Noon](https://noon.design), where we build AI design software. I work on the platform: delivery, release quality, infrastructure, security and AI quality.
+Today I'm VP Engineering at [Noon](https://noon.design), where we build AI design software. I lead the platform team: delivery, release quality, infrastructure and cloud cost, security, and hiring.
 
 I started in operations and DevOps, and most of the older posts here come from that time. Later I moved into SRE and then engineering leadership. I care about small teams that ship on predictable dates without breaking production.
 
 ### Where I've worked
 
-- **Noon** - Member of Technical Staff (2025 - now)
+- **Noon** - VP Engineering (2025 - now)
 - **PhonePe** - Head of Engineering, Lending (2024 - 2025)
 - **Grab**, Grab Financial Group (2017 - 2024)
   - Head of Engineering, FinCore and Insurance (Singapore)
